@@ -159,7 +159,7 @@ Titanic-Survival-EDA/
 ## 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/Gayathri-Reddy874/Titanic-Survival-EDA.git
+git clone https://github.com/Chowdri-Furkhan07/Titanic-Survival-Analytics.git
 cd Titanic-Survival-EDA
 ```
 
@@ -299,7 +299,7 @@ This project demonstrates practical understanding of:
 
 # 👩‍💻 Author
 
-## Mallareddygari Gayathri
+## Chowdri Furkhan
 
 **AI/ML Engineer | Data Science Enthusiast**
 
