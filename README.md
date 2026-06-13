@@ -219,7 +219,7 @@ This project is deployed using **Streamlit Cloud**.
 
 ### Live Application
 
-[Titanic_Survival]().
+[Titanic_Survival](https://titanic-survival-analytics-dcdrp6yxpspnbgxsqg5xkg.streamlit.app/).
 
 ---
 
